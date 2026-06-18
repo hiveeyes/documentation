@@ -13,6 +13,7 @@ Tasks and ideas
 
 As this is our brainstorming area, lots of content is in german, sorry.
 You might want to try the `Google translation of the "Hiveeyes system documentation" tasks`_.
+Fix broken links in documentation re: "XXX".
 
 
 ****
