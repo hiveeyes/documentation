@@ -74,7 +74,7 @@ Who is behind Hiveeyes?
 =======================
 We are a group of beekeepers from Berlin regularly meeting on
 wednesdays.
-We are Karsten, Robert, Clemens, Nik, Richard, Martin, Andreas and Dazz.
+We are Karsten, Robert, Clemens, Nik, einsiedlerkrebs, Martin, Andreas and Dazz.
 Feel welcome to `join us <Hiveeyes email_>`_.
 
 The community project originated from the independent `Open Bee Hive`_,
@@ -198,4 +198,3 @@ documents.
 Have fun!
 
 -- The Hiveeyes Developers.
-

@@ -147,7 +147,7 @@ It is a mesh topology, relaying data from node to node.
 Audio transmission
 ------------------
 
-| Richard
+| einsiedlerkrebs
 | 19:12 http://hackaday.com/2015/06/06/esp8266-as-a-networked-mp3-decoder/
 | 19:12 https://www.hackster.io/middleca/sending-sound-over-the-internet-f097b4
 |
@@ -159,7 +159,7 @@ Audio transmission
 | 19:26 https://nodemcu.readthedocs.io/en/master/en/modules/net/#netcreateserver
 | 19:27 https://github.com/nodemcu/nodemcu-firmware/issues/1085
 |
-| Richard
+| einsiedlerkrebs
 | 19:44 http://nodemcu.readthedocs.io/en/dev/en/modules/pcm/
 | 19:44 https://github.com/nodemcu/nodemcu-firmware/blob/dev/lua_examples/pcm/play_file.lua
 |

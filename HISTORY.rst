@@ -57,7 +57,7 @@ While providing a generic interface, it can serialize measurement values to CSV 
 
 2017-01-31 Platform upgrade
 ===========================
-Richard and Andreas upgraded the software releases on our platform server
+einsiedlerkrebs and Andreas upgraded the software releases on our platform server
 ``swarm.hiveeyes.org`` to their most recent versions.
 The upgrade worked fine, we didn't have any issues.
 
@@ -270,7 +270,7 @@ Karsten and Clemens are exhibitors at the yearly »Stadthonigfest Berlin 2016«.
   This is now based on the RadioHead_ and :ref:`beradio-c++` libraries for
   radio transmission. For building it, we switched to the fine `Arduino-Makefile`_.
 
-  Welcome LoRa! Cheers, Richard!
+  Welcome LoRa! Cheers, einsiedlerkrebs!
 
 
 2016-07-10 Publishing time: Everything is on GitHub, finally
@@ -334,7 +334,7 @@ and also have a look at `live data <https://fusiontables.googleusercontent.com/f
 
 2016-05-30 LoRa ahead!
 ======================
-Richard soldered a HopeRF RFM95 radio module onto a `JeeLink`_ USB adapter
+einsiedlerkrebs soldered a HopeRF RFM95 radio module onto a `JeeLink`_ USB adapter
 and started transmitting "Hello World" using the `RH_RF95 driver`_ of the
 fine RadioHead_ library by Mike McCauley of AirSpayce_. Cheers!
 
@@ -378,7 +378,7 @@ it will send appropriate alert notifications to beekeepers, cheers!
 
 2016-05-24 Platform upgrade
 ===========================
-Richard and Andreas upgraded the software releases on our platform server
+einsiedlerkrebs and Andreas upgraded the software releases on our platform server
 ``swarm.hiveeyes.org`` to their most recent versions.
 The upgrade worked fine, we didn't have any issues.
 
@@ -410,7 +410,7 @@ weight directly or indirectly through rain water (48 kg to 49 kg between
 Q: Does the water leak into the hive? Is it the electronics not behaving
 due to temperature drop or humidity increase?
 
-A: Richard revealed us that he'd put a bulky chipboard on top of the hive
+A: einsiedlerkrebs revealed us that he'd put a bulky chipboard on top of the hive
 in order to compensate on purpose for some weight-loss due to beehive work
 the other day. This piece of chipboard most probably have soaked up some
 rain water, thus responsible for the total weight increase. :-)
@@ -424,7 +424,7 @@ rain water, thus responsible for the total weight increase. :-)
 
     <iframe src="https://swarm.hiveeyes.org/grafana/dashboard-solo/db/berlin-wedding-1-official?theme=light&panelId=5&from=20160522T090500&to=20160522T200500" width="100%" height="425" frameborder="0"></iframe>
 
-Robinia blossom time ahead. Richard and Laura want to make genuine
+Robinia blossom time ahead. einsiedlerkrebs and Laura want to make genuine
 Robinia honey, so they harvested the honey which is currently in the hive.
 You can recognize the two spots at 14:00 hours and ~20:00 hours.
 
@@ -448,13 +448,13 @@ bee colony started swarming at the Hiveeyes
 .. todo::
 
     There's a another story about catching the colony from a nearby Robinia tree.
-    More on that later from Richard.
+    More on that later from einsiedlerkrebs.
 
 
 2016-05-19 Elektrischer Reporter
 ================================
 
-.. figure:: https://ptrace.hiveeyes.org/2016-07-10_ElRep149-Splash-Richard.jpg
+.. figure:: https://ptrace.hiveeyes.org/2016-07-10_ElRep149-Splash-einsiedlerkrebs.jpg
     :target: https://www.youtube.com/watch?v=GN6yCSbEcwg
     :alt: Elektrischer Reporter 149: Vernetzte Bienen, Fahrradlobbyisten und Spielausgrabungen
     :width: 800px
@@ -462,7 +462,7 @@ bee colony started swarming at the Hiveeyes
 .. container:: width-800
 
     In »*Elektrischer Reporter 149: Vernetzte Bienen, Fahrradlobbyisten und Spielausgrabungen*«,
-    Richard Pobering talks about the Hiveeyes project. Enjoy!
+    einsiedlerkrebs talks about the Hiveeyes project. Enjoy!
 
 |clearfix|
 
@@ -528,7 +528,7 @@ Release `Hiveeyes Arduino`_ source code for Arduino_-compatible microprocessors.
 2016-04-14 Elektrischer Reporter
 ================================
 Tobias Lenartz and Markus Börner from `Elektrischer Reporter`_
-visit us to interview Richard about our project,
+visit us to interview einsiedlerkrebs about our project,
 the documentary will be aired on May 19, 2016.
 
 .. figure:: https://ptrace.hiveeyes.org/2016-05-25_ElRep%20-%2001%20-%20Interview.jpg
@@ -548,13 +548,13 @@ the documentary will be aired on May 19, 2016.
 
     Markus Boerner and Tobias Lenartz in »ElRep #149: Vernetzte Bienen«
 
-.. figure:: https://ptrace.hiveeyes.org/2016-05-25_ElRep%20-%2003%20-%20Richard%20Pobering.jpg
-    :alt: Elektrischer Reporter "#149: Vernetzte Bienen": Richard Pobering
+.. figure:: https://ptrace.hiveeyes.org/2016-05-25_ElXXX.jpg
+    :alt: Elektrischer Reporter "#149: Vernetzte Bienen": einsiedlerkrebs
     :width: 400px
     :align: right
     :figclass: caption-regular
 
-    Richard Pobering in »ElRep #149: Vernetzte Bienen«
+    einsiedlerkrebs in »ElRep #149: Vernetzte Bienen«
 
 |clearfix|
 
@@ -590,12 +590,12 @@ The setup was pretty quick, we were finished in approx.
 |clearfix|
 
 .. figure:: https://ptrace.hiveeyes.org/2016-05-25_Scale%20Frame%20-%2003%20-%20Rigging.jpg
-    :alt: Richard is funneling the data
+    :alt: einsiedlerkrebs is funneling the data
     :width: 400px
     :align: left
     :figclass: caption-regular
 
-    Richard is funneling the data
+    einsiedlerkrebs is funneling the data
 
 .. figure:: https://ptrace.hiveeyes.org/2016-05-25_Scale%20Frame%20-%2004%20-%20Data.jpg
     :alt: Data arrives
@@ -1124,4 +1124,3 @@ open source beehive monitoring project:
 - http://www.euse.de/wp/blog/2011/12/teileliste/
 
 Clemens of `Open Hive`_ and Markus will get in touch later working on early prototypes of beehive scales.
-

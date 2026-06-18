@@ -15,7 +15,7 @@ Hiveeyes One
 ************
 Introduction
 ************
-Richard Pobering is writing the `Hiveeyes blog`_ while working on our
+einsiedlerkrebs is writing the `Hiveeyes blog`_ while working on our
 open source / open hardware beehive monitoring system.
 He engineered the RFM69_-based sensor node HEnode (`HEnode Blog`_), as well as the radio
 message protocol in form of the :ref:`beradio-spec`, an efficient transport
@@ -117,7 +117,7 @@ Presentations
 .. container:: width-800
 
     In »*Elektrischer Reporter 149: Vernetzte Bienen, Fahrradlobbyisten und Spielausgrabungen*«,
-    Richard Pobering talks about the Hiveeyes project. Enjoy!
+    einsiedlerkrebs talks about the Hiveeyes project. Enjoy!
 
 |clearfix|
 
@@ -186,7 +186,7 @@ Node
 
         LowPowerLab RFM69HW transceiver
 
-- .. todo:: Ask Richard for more links to sensor hardware and about how to assemble all stuff.
+- .. todo:: Ask einsiedlerkrebs for more links to sensor hardware and about how to assemble all stuff.
 
 
 Software
@@ -248,7 +248,7 @@ Backend
 
 Parts-list
 ==========
-.. todo:: Ask Richard.
+.. todo:: Ask einsiedlerkrebs.
 
 
 

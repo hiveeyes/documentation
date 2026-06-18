@@ -33,13 +33,13 @@ People
 
     `Clemens Gruber`_, :ref:`OpenHive`
 
-.. figure:: https://ptrace.hiveeyes.org/2016-05-25_hiveeyes-richard-pobering.jpg
-    :alt: Richard Pobering
+.. figure:: https://ptrace.hiveeyes.org/2016-05-25_hiveeyes-XXX.jpg
+    :alt: einsiedlerkrebs
     :figclass: caption-regular
     :width: 400px
     :align: right
 
-    Richard Pobering, Hiveeyes_
+    einsiedlerkrebs, Hiveeyes_
 
 |clearfix|
 
@@ -60,4 +60,3 @@ People
     Anne-Julia Scheuermann, `Hive Monitor`_
 
 |clearfix|
-
