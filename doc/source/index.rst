@@ -32,7 +32,6 @@ Welcome to the jungle.
     other-projects
     Changelogs <changes>
 
-    people
     contact
     LICENSE
     terms

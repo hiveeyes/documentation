@@ -12,7 +12,8 @@ CHANGES
 
 in-progress
 ===========
-- Update “other projects” page
+- Updated “other projects” page
+- Removed people page
 
 
 2017-02-06 0.9.0
@@ -117,7 +118,7 @@ in-progress
 - Improve “ptrace” make target: Proper filename shell- and url-escaping
 - Significant updates to :ref:`hiveeyes-system`,
   :ref:`hiveeyes-one`, :ref:`open-hive` and :ref:`history` pages
-- Add :ref:`people` page
+- Add people page
 - Replace unix times (epoch) by human-readable time format
   (UTC string) in links to Grafana reference dashboard
 - Tweak and polish documentation
