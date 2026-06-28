@@ -76,8 +76,8 @@
 .. Links to our own resources
 
 .. People
-.. _Karsten Harazim: http://karstenharazim.de/
-.. _Clemens Gruber: http://open-hive.org/
+.. _Karsten Harazim: https://karstenharazim.de/
+.. _Clemens Gruber: https://open-hive.org/
 
 .. Mauergarten
 .. _mauergarten e.V.: http://www.mauergarten.net/
